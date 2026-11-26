@@ -1,0 +1,21 @@
+# Virtual environment: machine-specific, rebuilt from requirements.txt
+.venv/
+
+# Python bytecode caches: generated automatically when code runs
+__pycache__/
+*.pyc
+
+# Jupyter autosave copies
+.ipynb_checkpoints/
+
+# pytest cache
+.pytest_cache/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets: never commit these
+.env
+*.env
