@@ -1,9 +1,9 @@
 # Progress Log
 
 ## Where we are
-**Stage 0: Setup and Python foundations** (in progress)
+**Stage 1: Frame the problem** (in progress). Stage 0 complete.
 
-**Next task:** Commit and push Task 0.2, then answer the two Stage 0 checkpoint questions (venv and requirements.txt; contribution timing). After that, start Stage 1.
+**Next task:** Commit the README, then decide between nominal and real dollars. After that, start `ASSUMPTIONS.md`.
 
 ## Environment
 - Python version: **3.13.2** (install the same version on the home PC)
@@ -18,7 +18,7 @@
 - [x] A notebook runs inside the venv
 - [x] Python basics: functions, lists, loops, if/else, f-strings, imports, numpy arrays
 - [x] Python basics: dicts
-- [ ] Checkpoint questions answered
+- [x] Checkpoint questions answered
 
 ## Session log
 ### 2026-12-28
@@ -33,11 +33,21 @@
 - Worked through why the order of returns matters once there are withdrawals or contributions; started `INTERVIEW_NOTES.md`.
 - Learned: adding the contribution before the return gives it an extra year of growth (117.6 instead of 118 for member 1).
 
+### 2027-01-01
+- Drafted the README Problem section (Claude wrote the final version from Ian's draft, at Ian's request).
+- Compared ruin with income shortfall, and why the spending target must rise with inflation.
+- To revisit: the 30-second pitch in Ian's own words (Ian asked for a sample instead), and the strengths and weaknesses of ruin as a measure.
+
 ## Decisions
-- None yet.
+- Ruin = super balance reaches zero while the member is alive, even if they still get the Age Pension. (Confirmed by Ian, 2027-01-01.)
+- The finished project also offers a second measure, income shortfall: total income including the Age Pension falls below the spending target. Build it in Stages 7-8 and make it an option in the Stage 9 app.
+
+Proposed in the README, to be confirmed by Ian:
+- Base member is a single homeowner, aged 39, retiring at 65 (two years before Age Pension age).
+- All outputs run forwards from inputs to outcomes.
 
 ## Open questions
-- None yet.
+- Contribution timing: which annual-step convention (start, middle or end of year) best matches how super is really paid? Decide in Stage 2; check the current payment rules on ato.gov.au.
 
 ## Extensions (parked until the core is finished)
 - Couples
@@ -46,3 +56,4 @@
 - Annuities and lifetime income products
 - Bootstrapping historical returns
 - Monthly time steps
+- Solve backwards: the retirement age or contribution needed to reach a target balance
