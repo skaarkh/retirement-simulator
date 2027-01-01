@@ -3,33 +3,45 @@
 ## Where we are
 **Stage 1: Frame the problem** (in progress). Stage 0 complete.
 
-**Next task (Sat 2 Jan):** Confirm the base member in the README, then decide between nominal and real dollars. After that, start `ASSUMPTIONS.md` and give the 30-second pitch.
+**Next task (Sat 2 Jan):** Task 1.2, look up the first four parameters and record them in `ASSUMPTIONS.md` (template created; Ian chose to do this first). Then confirm the base member in the README, decide between nominal and real dollars, and give the 30-second pitch.
 
-## Schedule: finish by 31 January 2027
-Agreed 2027-01-01. About 3.5 hours a day, 6 days a week, Fridays off (the only buffer). Estimate: about 90 hours (range 70-110).
+## Schedule: finish by 21 January 2027
+Agreed 2027-01-01 (replaces the 3.5-hour plan). 5 hours a day, 6 days a week, Fridays off: 18 working days, 90 hours. 22-31 January is buffer before the original 31 January goal.
+
+Daily timetable, block by block: https://docs.google.com/document/d/1LNqeJZs40-3-ezafzCVDpxiC3pSQn_GG1xXTZNwEoJw/edit
+
+**Each day:** recall 20 min, core work 1.5 h, core work 1.5 h, lighter work 1.5 h, explain and commit 10 min. New Python stays inside the two core blocks.
 
 | Dates | Stage | Done when |
 |---|---|---|
 | Sat 2 Jan | 1. Frame the problem | README confirmed, nominal vs real decided, `ASSUMPTIONS.md` started, pitch in Ian's own words |
 | Sun 3 - Mon 4 | 2. Deterministic projection | Tests pass, roughly matches Moneysmart |
-| Tue 5 - Wed 6 (first half) | 3. Taxes and fees | One-year hand calculation matches |
-| Wed 6 - Sun 10 (first half) | 4. Monte Carlo returns | Zero volatility reproduces Stage 2, fan chart works |
-| Sun 10 - Tue 12 | 5. Stochastic inflation | Simulated statistics match the assumptions |
-| Wed 13 - Thu 14 | 6. Random lifespan | Life expectancy approximately matches the table |
-| Sat 16 - Tue 19 | 7. Drawdown and Age Pension | Matches official worked examples |
-| Wed 20 - Sun 24 | 8. Analysis | 3 findings, each with a chart and a "so what" |
-| Mon 25 - Tue 26 | 9. Streamlit app | Public link works |
-| Wed 27 - Sun 31 | 10. README, write-up, mock interview | Everything pushed and polished |
+| Tue 5 | 3. Taxes and fees | One-year hand calculation matches |
+| Wed 6 - Thu 7 | 4. Monte Carlo returns | Zero volatility reproduces Stage 2, fan chart works |
+| Sat 9 - Sun 10 | 5. Stochastic inflation | Simulated statistics match the assumptions |
+| Mon 11 - Tue 12 (first half) | 6. Random lifespan | Life expectancy approximately matches the table |
+| Tue 12 - Sat 16 (first half) | 7. Drawdown and Age Pension | Matches official worked examples |
+| Sat 16 - Mon 18 | 8. Analysis | 3 findings, each with a chart and a "so what" |
+| Mon 18 - Tue 19 | 9. Streamlit app | Public link works |
+| Wed 20 - Thu 21 | 10. README, write-up, mock interview | Everything pushed and polished |
 
 **Progress checks**
 - Mon 4 Jan: if Stage 2 isn't finished, re-plan straight away.
-- Thu 14 Jan: if Stage 6 isn't finished, start cutting scope.
+- Thu 7 Jan: if Ian can't rewrite the previous day's code from a blank file, drop back to 3.5 hours a day and aim for 31 January.
+- Thu 14 Jan: if the Age Pension tests aren't written and mostly passing, use the buffer days, then start cutting scope.
 
 **Cut in this order if behind:** guardrails strategy, then percentage-of-balance drawdown, then app polish. Never cut the checkpoints or explaining the code back.
 
-**Protecting the schedule**
-- Look up the next stage's parameters in spare moments, especially the Age Pension rules before 16 January.
-- If switching to the home PC in January, do it on a Friday and allow 1-2 hours.
+**Learning rules**
+- Try for 15 minutes before asking for a hint.
+- Don't start a new task until the last one can be explained.
+- When careless errors start, stop new material and switch to the lighter block.
+
+**Updating the timetable (Claude does this)**
+- At "wrap up", and again at the start of the next session if it was missed: set each block's status, then fill in the next working day's "Recap" and "Weaknesses" lines from the session log.
+- Aim the next day's recall block at the latest weakness, and move unfinished work forward.
+
+**If switching to the home PC in January,** do it on a Friday and allow 1-2 hours.
 
 ## Environment
 - Python version: **3.13.2** (install the same version on the home PC)
